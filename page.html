@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Saturday 28 November 2026 — the world in one page</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1024px; height: 1024px; background: #ece5d6; }
+  body { font-family: Georgia, "Times New Roman", serif; color: #17140f; -webkit-font-smoothing: antialiased; }
+  .page {
+    width: 1024px; height: 1024px; padding: 15px 20px 11px;
+    background: radial-gradient(130% 100% at 10% -10%, #f9f4e8 0%, #f3edde 58%, #e7dfcd 100%);
+    display: flex; flex-direction: column; border: 1px solid #c9bfa9;
+  }
+
+  .masthead { display: flex; align-items: flex-end; justify-content: space-between; border-top: 5px double #17140f; border-bottom: 3px double #17140f; padding: 6px 0 5px; }
+  .mk { font-family: "Segoe UI", Arial, sans-serif; font-size: 8.4px; letter-spacing: 2.1px; text-transform: uppercase; color: #7d7362; line-height: 1.55; width: 152px; }
+  .mk b { color: #9c2f1c; letter-spacing: 2.4px; }
+  .mtitle { font-size: 54px; font-weight: 700; letter-spacing: -2px; line-height: .9; text-align: center; flex: 1; }
+  .mk.r { text-align: right; }
+
+  .datebar { display: flex; align-items: baseline; gap: 13px; border-bottom: 1px solid #17140f; padding: 4px 0; }
+  .datebar .d { font-family: "Segoe UI", Arial, sans-serif; font-size: 22px; font-weight: 700; letter-spacing: .2px; text-transform: uppercase; }
+  .datebar .s { font-family: "Segoe UI", Arial, sans-serif; font-size: 8.8px; letter-spacing: 2.5px; text-transform: uppercase; color: #6f6555; }
+  .datebar .sp { flex: 1; }
+
+  .lead { position: relative; height: 290px; margin-top: 7px; border-bottom: 1px solid #17140f; }
+  .lead .inset { position: absolute; right: 0; top: 8px; width: 604px; }
+  .lead .inset img { width: 100%; display: block; }
+  .lead .fade { position: absolute; left: 0; top: 0; width: 646px; height: 290px; background: linear-gradient(90deg, #f4eee0 0%, #f4eee0 41%, rgba(244,238,224,.95) 55%, rgba(244,238,224,0) 74%); }
+  .lead .copy { position: relative; width: 570px; padding-top: 4px; }
+  .kick { font-family: "Segoe UI", Arial, sans-serif; font-size: 9px; font-weight: 700; letter-spacing: 2.6px; text-transform: uppercase; color: #9c2f1c; margin-bottom: 3px; }
+  h1 { font-size: 43px; line-height: .95; letter-spacing: -1.4px; font-weight: 700; }
+  h1 .lt { font-weight: 400; }
+  .deck { font-size: 12.4px; line-height: 1.34; margin-top: 6px; color: #241f19; }
+  .deck b { font-weight: 700; }
+  .lfacts { display: flex; gap: 13px; margin-top: 7px; }
+  .lfacts div { font-family: "Segoe UI", Arial, sans-serif; font-size: 8px; letter-spacing: 1.1px; text-transform: uppercase; color: #403a31; border-left: 2px solid #9c2f1c; padding-left: 6px; line-height: 1.35; }
+  .lfacts b { display: block; font-size: 16px; letter-spacing: -.3px; color: #17140f; }
+
+  .body { flex: 1; display: grid; grid-template-columns: 1fr 1fr 1fr; margin-top: 8px; overflow: hidden; }
+  .col { padding: 0 10px; border-right: 1px solid #b5a992; display: flex; flex-direction: column; justify-content: space-between; }
+  .col:first-child { padding-left: 0; }
+  .col:last-child { border-right: 0; padding-right: 0; }
+
+  .sec { margin-bottom: 0; }
+  .sh { font-family: "Segoe UI", Arial, sans-serif; font-size: 9.4px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: #9c2f1c; border-top: 1.5px solid #17140f; padding-top: 2px; margin-bottom: 3px; display: flex; justify-content: space-between; align-items: baseline; }
+  .sh span { color: #8b8170; font-weight: 400; letter-spacing: .9px; font-size: 7.4px; text-transform: uppercase; }
+  h3 { font-size: 15px; line-height: 1.12; letter-spacing: -.2px; margin-bottom: 2px; }
+  h3.big { font-size: 17.6px; line-height: 1.08; }
+  p.t { font-size: 9.7px; line-height: 1.36; color: #241f19; text-align: justify; }
+  .t b { font-weight: 700; }
+  .dc::first-letter { font-size: 25px; float: left; line-height: .8; padding: 2px 3px 0 0; font-weight: 700; }
+  .brief { margin-top: 1px; }
+  .brief li { list-style: none; font-size: 9.2px; line-height: 1.32; text-indent: -8px; padding-left: 8px; margin-bottom: 3px; color: #241f19; }
+  .brief li b { font-weight: 700; }
+
+  .nums { margin-top: 7px; border-top: 3px double #17140f; border-bottom: 1px solid #17140f; display: grid; grid-template-columns: repeat(6, 1fr); }
+  .num { padding: 4px 7px 4px 0; border-right: 1px solid #b5a992; }
+  .num:last-child { border-right: 0; }
+  .num b { display: block; font-size: 21px; line-height: 1; letter-spacing: -.9px; }
+  .num span { display: block; font-family: "Segoe UI", Arial, sans-serif; font-size: 7.4px; letter-spacing: .8px; text-transform: uppercase; color: #5e5546; margin-top: 2px; line-height: 1.25; }
+
+  .foot { display: flex; justify-content: space-between; font-family: "Segoe UI", Arial, sans-serif; font-size: 7.4px; letter-spacing: 1.4px; text-transform: uppercase; color: #6f6555; padding-top: 3px; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="masthead">
+    <div class="mk"><b>One day · one page</b><br>World news digest</div>
+    <div class="mtitle">THE WORLD REPORT</div>
+    <div class="mk r">Saturday edition<br>No. 332</div>
+  </div>
+
+  <div class="datebar">
+    <div class="d">Saturday 28 November 2026</div>
+    <div class="s">the whole day, in one page</div>
+    <div class="sp"></div>
+    <div class="s">war · politics · climate · economy</div>
+  </div>
+
+  <div class="lead">
+    <div class="inset"><img src="hormuz.svg" alt=""></div>
+    <div class="fade"></div>
+    <div class="copy">
+      <div class="kick">Gulf war · Strait of Hormuz</div>
+      <h1>US forces disable a tanker<br><span class="lt">as the blockade of Iran holds</span></h1>
+      <div class="deck">A US aircraft fired <b>precision munitions into the stern of the Pacific Archer</b>, a Palau-flagged tanker that had left Iran's Bandar Abbas, CENTCOM said. The crew was unharmed. Six ships have been disabled and <b>158 redirected</b> since Washington closed Iran's ports in July.</div>
+      <div class="lfacts">
+        <div><b>6</b>ships disabled<br>by the blockade</div>
+        <div><b>158</b>ships turned<br>back from Iran</div>
+        <div><b>2</b>Italians killed<br>at a Kuwait base</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="body">
+    <div class="col">
+      <div class="sec">
+        <div class="sh">Middle East <span>Kuwait · Yemen · Gaza</span></div>
+        <h3>Kuwait summons Iran's envoy over deadly drone strike</h3>
+        <p class="t dc">Kuwait's foreign ministry condemned "continued Iranian attacks" after a drone hit a military site and killed two technicians of Rheinmetall Italia; a Kuwaiti and a Pakistani were wounded. Iran denied responsibility. UN chief António Guterres urged restraint, warning that renewed hostilities would have "devastating consequences" for the region.</p>
+      </div>
+      <div class="sec">
+        <div class="sh">Yemen <span>Houthi escalation</span></div>
+        <p class="t">Saudi air defences shot down a cruise missile aimed at Riyadh, and the Houthis claimed strikes on the capital's airport and on energy sites. The Saudi-led coalition said it destroyed the assets behind the attacks; an airstrike on Sanaa wounded at least 15 people.</p>
+      </div>
+      <div class="sec">
+        <div class="sh">Gaza <span>West Bank</span></div>
+        <p class="t">An Israeli strike killed two people near a clinic in Gaza. A satirical "GTA: West Bank Edition" skit mocked National Security Minister Itamar Ben-Gvir, and Costa Rica barred UN rapporteur Francesca Albanese from entering.</p>
+      </div>
+      <div class="sec">
+        <div class="sh">Africa <span>Khartoum</span></div>
+        <p class="t">Residents of Sudan's capital began a clean-up drive as rubbish and rubble threatened public health, with disease adding to the damage of war.</p>
+      </div>
+      <div class="sec">
+        <div class="sh">Ukraine <span>Russia</span></div>
+        <p class="t">Moscow said it downed <b>1,246 Ukrainian drones</b> overnight in the second straight mass attack. Kyiv reported its first laser downing of a jet-powered drone. Russian strikes damaged transport in Dnipro and wounded five.</p>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="sec">
+        <div class="sh">Europe <span>Brussels · Tirana</span></div>
+        <h3 class="big">EU budget summit collapses over Ukraine and a 3% US tech tax</h3>
+        <p class="t dc">More than twelve hours of talks over the 2028–2034 budget ended without agreement, as leaders split on how to fund Kyiv and on a proposed 3% levy on US technology firms. A decision was pushed to December. Volodymyr Zelenskyy accused Donald Trump of cosying up to Putin as EU funding slipped again.</p>
+      </div>
+      <div class="sec">
+        <div class="sh">Albania <span>Tirana</span></div>
+        <p class="t">Thousands of student-led demonstrators demanded Prime Minister Edi Rama resign; clashes left opposition MP Kliti Hoti hit by a rubber bullet, in stable condition. Police fired tear gas as fires burned beside riot lines.</p>
+      </div>
+      <div class="sec">
+        <div class="sh">Spain · Germany <span>Weather</span></div>
+        <p class="t">A capsized tanker holding <b>7,000 tonnes of diesel</b> off Spain was to be towed immediately amid spill fears. Germany warned of black ice and opened its avalanche season on the Zugspitze.</p>
+      </div>
+      <div class="sec">
+        <div class="sh">Also on the day <span>Sport · Politics</span></div>
+        <ul class="brief">
+          <li><b>Victoria:</b> the Coalition is projected to win the state election, ending twelve years of Labor government in Australia's second-largest state.</li>
+          <li><b>FIFA</b> may scrap the peace prize it gave Donald Trump; Tyson Fury is cleared to fight Anthony Joshua.</li>
+          <li><b>Cricket:</b> Australia dropped Nathan Lyon for its Test series against New Zealand.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="sec">
+        <div class="sh">Asia <span>Kunar · Taipei · Delhi</span></div>
+        <h3>School blast in Afghanistan kills 10 students</h3>
+        <p class="t">An explosion at a school in north-eastern Kunar province killed ten students and wounded more than 110; schoolbags and shoes lay in the rubble of a classroom.</p>
+      </div>
+      <div class="sec">
+        <div class="sh">Taiwan <span>Local elections</span></div>
+        <p class="t">The ruling DPP doubled the cities and counties it holds but lost the Taipei mayoral race. Beijing's Taiwan Affairs Office said "reunification cannot be stopped". In Delhi, Rahul Gandhi called the delimitation bill the BJP's "escape plan".</p>
+      </div>
+      <div class="sec">
+        <div class="sh">Americas <span>Lima · Stanley · New York</span></div>
+        <p class="t">El Niño rains flooded Peru and Ecuador, forcing hundreds from their homes. A tribunal rejected Argentina's bid to halt oil drilling off the Falklands. New York held its 100th Macy's parade after its first weather postponement.</p>
+      </div>
+      <div class="sec">
+        <div class="sh">Economy <span>Crypto · Labour</span></div>
+        <p class="t">Binance's founder suggested that complacency preceded the <b>$6.3bn</b> theft from the exchange, and Amazon staff rallied for strikes in 20 countries on Black Friday.</p>
+      </div>
+      <div class="sec">
+        <div class="sh">United States <span>Washington</span></div>
+        <p class="t">Donald Trump pressed a federal judge to authorise his renovation of a flooded Washington golf course, calling the flood an "act of God", as he stuck to his agenda after the midterm rebuke.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="nums">
+    <div class="num"><b>1,246</b><span>drones downed over Russia</span></div>
+    <div class="num"><b>10</b><span>students killed in Kunar</span></div>
+    <div class="num"><b>110+</b><span>hurt in the school blast</span></div>
+    <div class="num"><b>7,000 t</b><span>diesel in a capsized tanker</span></div>
+    <div class="num"><b>$6.3bn</b><span>stolen from Binance</span></div>
+    <div class="num"><b>12 hrs</b><span>of EU talks, no budget deal</span></div>
+  </div>
+
+  <div class="foot">
+    <div>The World Report · the news of Saturday 28 November 2026</div>
+    <div>Compiled from the day's reporting</div>
+  </div>
+</div>
+<script>window.addEventListener('load',()=>{const pg=document.querySelector('.page');const q={H:pg.scrollHeight,W:pg.scrollWidth,body:document.querySelector('.body').clientHeight,cols:[...document.querySelectorAll('.col')].map(c=>[c.scrollHeight,c.lastElementChild.getBoundingClientRect().bottom])};const m=document.createElement('meta');m.id='qa';m.content=JSON.stringify(q);document.head.appendChild(m);});</script>
+</body>
+</html>
